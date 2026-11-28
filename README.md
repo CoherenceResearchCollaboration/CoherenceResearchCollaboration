@@ -1,5 +1,16 @@
 # Coherence Research Collaboration
 
+## Current preprint: Relational Necessity
+
+**Kelly B. Heaton · Version 1.0 · 27 November 2026.** *Paths, Attachments, and Invariants in the Integer Cell Atlas.* The paper shows where prescribed arithmetic relationships first obstruct an embedding in three-dimensional space, and what standard invariants can miss.
+
+- [Read the abstract and download the PDF](https://coherenceresearchcollaboration.github.io/CoherenceResearchCollaboration/papers/relational-necessity.html)
+- [Cite the paper on Zenodo](https://doi.org/10.5281/zenodo.24600070)
+- [Reproduce the results](https://doi.org/10.5281/zenodo.24600023)
+- [Open the two interactive Atlas viewers](https://coherenceresearchcollaboration.github.io/integer-cell-atlas-viewers/)
+
+The preprint mirror carries [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), except where otherwise noted. The historical archive below retains its existing status notes and licenses.
+
 **Current research:** Start at the [Lucerna Veritas Research Archive](https://www.lucernaveritas.ai/research-archive) for active projects and the latest status of each publication.
 
 **Historical work:** This GitHub profile preserves dated papers, code, and reproducibility materials from Kelly B. Heaton and the collaboration. The historical files record what was tested and how the work changed; they are not a list of current findings.
