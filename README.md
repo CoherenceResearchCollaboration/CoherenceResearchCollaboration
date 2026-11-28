@@ -27,7 +27,7 @@ This repository is an **active research archive**, not the current claim ceiling
 
 Earlier papers and code remain public because the research process itself is part of the record: the insights, errors, revisions, audits, and failures are central to the work. Some older claims have been revised, retired, quarantined, or reclassified under the program’s current Determinacy-governed review process.
 
-The current public framing is maintained through Lucerna Veritas. GitHub serves as a preservation and reproducibility layer.
+For current research and claim-by-claim status notes, start with the [Lucerna Veritas Research Archive](https://www.lucernaveritas.ai/research-archive). GitHub preserves dated releases and reproducibility materials. The archive distinguishes claims that later tests ruled out, interpretations that were superseded, and methods that remain useful.
 
 In short:
 
@@ -98,12 +98,12 @@ These papers are preserved as dated research releases. Status notes will continu
 
 | Paper | Title | Status | PDF | HTML | TXT |
 |---|---|---|---|---|---|
-| P1 | Vacuum Impedance as the Organizing Principle of Atomic Spectra | Legacy release; current status under review | [PDF](https://doi.org/10.5281/zenodo.19164224) | [HTML](papers/P1.html) | [TXT](papers/P1.txt) |
-| P2 | Electromagnetic Closure and the Fine-Structure Constant: A Geometric Derivation | Legacy release; concepts under re-audit and synthesis | [PDF](https://doi.org/10.5281/zenodo.19157339) | [HTML](papers/P2.html) | [TXT](papers/P2.txt) |
+| P1 | Vacuum Impedance as the Organizing Principle of Atomic Spectra | Historical; universal IE/4 gap claim falsified. The hydrogenic quarter-energy relationship remains a mathematical feature, not a derivation of electron mass. | [PDF](https://doi.org/10.5281/zenodo.19164224) | [HTML](papers/P1.html) | [TXT](papers/P1.txt) |
+| P2 | Electromagnetic Closure and the Fine-Structure Constant: A Geometric Derivation | Historical; proposed derivation of the fine-structure constant is not a current result. The exact impedance identity is retained. | [PDF](https://doi.org/10.5281/zenodo.19157339) | [HTML](papers/P2.html) | [TXT](papers/P2.txt) |
 | P3 | Determinacy Under Quotient Representations | Active revision | [PDF](https://doi.org/10.5281/zenodo.18868210) | [HTML](papers/P3.html) | [TXT](papers/P3.txt) |
-| P4 | The Encounter of Two Primitives and One Flaw | Legacy release; teaching material deferred pending review | [PDF](https://doi.org/10.5281/zenodo.19194036) | [HTML](papers/P4.html) | [TXT](papers/P4.txt) |
-| P5 | The Proton Mass from Atomic Spectra | Legacy release; retained as part of the audit record | [PDF](https://doi.org/10.5281/zenodo.19355588) | [HTML](papers/P5.html) | [TXT](papers/P5.txt) |
-| P6 | On the Geometric Origin of Particle Masses | Legacy release; retained as historical record | [PDF](https://doi.org/10.5281/zenodo.19543540) | [HTML](papers/P6.html) | [TXT](papers/P6.txt) |
+| P4 | The Encounter of Two Primitives and One Flaw | Historical synthesis; strongest physical claims superseded; conceptual material remains under review. | [PDF](https://doi.org/10.5281/zenodo.19194036) | [HTML](papers/P4.html) | [TXT](papers/P4.txt) |
+| P5 | The Proton Mass from Atomic Spectra | Historical; proton-mass derivation is not a validated result. | [PDF](https://doi.org/10.5281/zenodo.19355588) | [HTML](papers/P5.html) | [TXT](papers/P5.txt) |
+| P6 | On the Geometric Origin of Particle Masses | Historical speculative work; particle-mass derivations are not established results. | [PDF](https://doi.org/10.5281/zenodo.19543540) | [HTML](papers/P6.html) | [TXT](papers/P6.txt) |
 
 ---
 
