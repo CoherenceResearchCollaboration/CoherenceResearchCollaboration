@@ -1,13 +1,8 @@
-# Coherence Research Collaboration Archive
+# Coherence Research Collaboration
 
-**Research archive and reproducibility materials for Kelly B. Heaton / Lucerna Veritas**
+**Current research:** Start at the [Lucerna Veritas Research Archive](https://www.lucernaveritas.ai/research-archive) for active projects and the latest status of each publication.
 
-This repository preserves public research releases, machine-readable paper conversions, selected reproducibility materials, and the historical record of an evolving human–AI research program.
-
-The current research home is:
-
-**Lucerna Veritas**  
-https://www.lucernaveritas.ai/
+**Historical work:** This GitHub profile preserves dated papers, code, and reproducibility materials from Kelly B. Heaton and the collaboration. The historical files record what was tested and how the work changed; they are not a list of current findings.
 
 Essays and public reflections are published at:
 
@@ -23,7 +18,7 @@ https://www.kellyheatonstudio.com/
 
 ## Current status
 
-This repository is an **active research archive**, not the current claim ceiling of the program.
+This repository is maintained as a public index and archive, not as a statement of current results.
 
 Earlier papers and code remain public because the research process itself is part of the record: the insights, errors, revisions, audits, and failures are central to the work. Some older claims have been revised, retired, quarantined, or reclassified under the program’s current Determinacy-governed review process.
 
