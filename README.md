@@ -2,12 +2,17 @@
 
 ## Current preprint: Relational Necessity
 
-**Kelly B. Heaton · Version 1.0 · 27 November 2026.** *Paths, Attachments, and Invariants in the Integer Cell Atlas.* The paper shows where prescribed arithmetic relationships first obstruct an embedding in three-dimensional space, and what standard invariants can miss.
+**Kelly B. Heaton · Version 1.0 · 27 November 2026.** *Paths, Attachments, and Invariants in the Integer Cell Atlas.*
 
+**Why 10 changes everything.** What shape do the integers make when we keep track of how they lead to one another? In the Atlas, counting and prime multiplication give different routes. When an arithmetic identity makes two routes agree, a face joins them.
+
+The Atlas on the positive integers through 9 fits in three dimensions. Include 10 and the relationships that come with it, and four dimensions are needed. Remove one particular face at 10 and the Atlas fits in three dimensions again, without removing a single point or edge. The result shows what a list of parts can miss: how those parts are joined determines what can fit.
+
+- [Compare 9 and 10 in the guided tour](https://coherenceresearchcollaboration.github.io/integer-cell-atlas-viewers/Integer-Cell-Atlas-Fable-Explorer-v1.0.html#stop=3)
 - [Read the abstract and download the PDF](https://coherenceresearchcollaboration.github.io/CoherenceResearchCollaboration/papers/relational-necessity.html)
 - [Cite the paper on Zenodo](https://doi.org/10.5281/zenodo.24600070)
 - [Reproduce the results](https://doi.org/10.5281/zenodo.24600023)
-- [Open the two interactive Atlas viewers](https://coherenceresearchcollaboration.github.io/integer-cell-atlas-viewers/)
+- [Explore both Atlas viewers](https://coherenceresearchcollaboration.github.io/integer-cell-atlas-viewers/)
 
 The preprint mirror carries [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), except where otherwise noted. The historical archive below retains its existing status notes and licenses.
 
